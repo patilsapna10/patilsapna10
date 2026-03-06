@@ -4,6 +4,7 @@
 
 
 <h1 align ="center">Hi ,I'm Swapna Patil </h>
+
 <h3 align="center">A passionate .Net Full Stack Developer from Indian</h3>
 <h3 align="center">A recent Final graduate aspiring to kickstart a career in Software Industry..</h3>
 
@@ -14,6 +15,7 @@
 
 
 <h3 align="left">👩‍💻A Few Thicks About Me :- </h3>
+
 💡 I like to explore new develop software solutions and quick hacks.<br>
 🎓 I'm currently studying Computer Science.<br>
 🌱 I'm on track for learning more about .Net Full Stack Developer .<br>
@@ -21,8 +23,6 @@
 💬 Feel free to reach out to me for pro bono consulting and volunteering, or just for some interesting discussion.<br>
 ✉️ You can shoot me an email at [https://mail.sapnapatil9353@gmail.com ]or  linkedin :(https://www.www.linkedin.com/in/sapnapatil07)<br>
  I'll try to respond as soon as I can..!
-
-
 
 
 
